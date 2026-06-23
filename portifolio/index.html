@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Brunno Rabelo Bertunes, desenvolvedor Full Stack focado em experiências digitais modernas, acessíveis e eficientes.">
+    <meta name="theme-color" content="#08090d">
+    <meta property="og:title" content="Brunno Rabelo | Desenvolvedor Full Stack">
+    <meta property="og:description" content="Conheça meus projetos, habilidades e trajetória no desenvolvimento web.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/social-preview.png">
+    <meta property="og:image:width" content="1734">
+    <meta property="og:image:height" content="907">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Brunno Rabelo | Desenvolvedor Full Stack</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="header">
+        <div class="interface header__content">
+            <a class="brand" href="#inicio" aria-label="Brunno Dev — início">
+                <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>Brunno<span>Dev</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#jornada">Jornada</a>
+                <a href="#projetos">Projetos</a>
+                <a class="button button--small" href="#contato">Vamos conversar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero interface" id="inicio" aria-labelledby="hero-title">
+            <div class="hero__content reveal">
+                <p class="eyebrow"><span></span> Disponível para novos desafios</p>
+                <h1 id="hero-title">Olá, eu sou o <strong>Brunno.</strong></h1>
+                <p class="hero__role"><span class="typing" data-text="Desenvolvedor Full Stack">Desenvolvedor Full Stack</span></p>
+                <p class="hero__description">
+                    Transformo ideias em experiências digitais modernas e funcionais. Construo interfaces responsivas
+                    com HTML, CSS e JavaScript e amplio minha visão de back-end com C#.
+                </p>
+
+                <div class="hero__actions">
+                    <a class="button" href="#projetos">Conhecer projetos <i class="bi bi-arrow-down-right" aria-hidden="true"></i></a>
+                    <a class="text-link" href="curriculo.html">Ver currículo <i class="bi bi-file-earmark-person" aria-hidden="true"></i></a>
+                </div>
+
+                <div class="social-links" aria-label="Redes sociais">
+                    <a href="https://www.linkedin.com/in/brunnorabelodev" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Brunno">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/BrunnoRBertunes" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Brunno">
+                        <i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span>
+                    </a>
+                    <a href="https://www.instagram.com/_.rabelo_" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Brunno">
+                        <i class="bi bi-instagram" aria-hidden="true"></i><span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero__visual reveal" aria-label="Foto de Brunno Rabelo">
+                <div class="hero__glow"></div>
+                <div class="hero__frame">
+                    <img src="img/foto.png" alt="Brunno Rabelo, desenvolvedor Full Stack" width="1024" height="1166">
+                    <div class="code-badge code-badge--top" aria-hidden="true"><span>01</span> clean code</div>
+                    <div class="code-badge code-badge--bottom" aria-hidden="true"><span>+</span> evolução constante</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--border" id="habilidades" aria-labelledby="habilidades-title">
+            <div class="interface">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">O que eu faço</p>
+                        <h2 id="habilidades-title">Tecnologia com <strong>propósito.</strong></h2>
+                    </div>
+                    <p>Do primeiro rascunho à entrega, busco equilibrar estética, clareza e uma base de código sustentável.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <span class="service-card__number">01</span>
+                        <i class="bi bi-window-stack" aria-hidden="true"></i>
+                        <h3>Desenvolvimento web</h3>
+                        <p>Sites modernos, responsivos e construídos para funcionar bem em qualquer tela.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-card__number">02</span>
+                        <i class="bi bi-bezier2" aria-hidden="true"></i>
+                        <h3>Interfaces intuitivas</h3>
+                        <p>Experiências claras, acessíveis e pensadas para facilitar a jornada de quem usa.</p>
+                    </article>
+                    <article class="service-card reveal">
+                        <span class="service-card__number">03</span>
+                        <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                        <h3>Qualidade e performance</h3>
+                        <p>Código organizado, boas práticas e atenção aos detalhes que fazem o produto evoluir.</p>
+                    </article>
+                </div>
+
+                <div class="stack reveal" aria-label="Tecnologias">
+                    <p>Minha stack atual</p>
+                    <ul>
+                        <li><i class="bi bi-filetype-html" aria-hidden="true"></i> HTML5</li>
+                        <li><i class="bi bi-filetype-css" aria-hidden="true"></i> CSS3</li>
+                        <li><i class="bi bi-filetype-js" aria-hidden="true"></i> JavaScript</li>
+                        <li><i class="bi bi-hash" aria-hidden="true"></i> C#</li>
+                        <li><i class="bi bi-git" aria-hidden="true"></i> Git</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="sobre" aria-labelledby="sobre-title">
+            <div class="interface about">
+                <div class="about__aside reveal" aria-hidden="true">
+                    <span class="about__symbol">{ }</span>
+                    <p>Curiosidade move.<br>Prática transforma.</p>
+                </div>
+                <div class="about__content reveal">
+                    <p class="eyebrow">Um pouco sobre mim</p>
+                    <h2 id="sobre-title">Construindo hoje o profissional que quero ser <strong>amanhã.</strong></h2>
+                    <p>
+                        Sou Brunno Rabelo Bertunes, desenvolvedor em formação contínua e apaixonado por tecnologia.
+                        Gosto de entender como cada parte de um produto se conecta — da experiência visual à lógica
+                        que acontece por trás da tela.
+                    </p>
+                    <p>
+                        Minha rotina é guiada por projetos práticos, estudo constante e atenção a boas práticas.
+                        Procuro oportunidades em que eu possa contribuir, aprender com o time e transformar desafios
+                        reais em soluções simples e bem executadas.
+                    </p>
+                    <div class="about__facts">
+                        <div><strong>Full Stack</strong><span>área de foco</span></div>
+                        <div><strong>4+</strong><span>tecnologias em evolução</span></div>
+                        <div><strong>100%</strong><span>vontade de aprender</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--journey" id="jornada" aria-labelledby="jornada-title">
+            <div class="interface journey">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">Minha evolução</p>
+                        <h2 id="jornada-title">Aprendizado que vira <strong>prática.</strong></h2>
+                    </div>
+                    <p>Uma trajetória em construção, guiada por fundamentos sólidos, projetos reais e curiosidade constante.</p>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline__item reveal">
+                        <span class="timeline__marker" aria-hidden="true">01</span>
+                        <div><p class="timeline__label">Base técnica</p><h3>Fundamentos do desenvolvimento web</h3><p>HTML semântico, CSS responsivo e JavaScript para transformar conceitos em interfaces funcionais.</p></div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <span class="timeline__marker" aria-hidden="true">02</span>
+                        <div><p class="timeline__label">Momento atual</p><h3>Projetos práticos e boas práticas</h3><p>Aplicação de acessibilidade, organização de código, performance e experiência do usuário em entregas completas.</p></div>
+                    </li>
+                    <li class="timeline__item reveal">
+                        <span class="timeline__marker" aria-hidden="true">03</span>
+                        <div><p class="timeline__label">Próximo capítulo</p><h3>Aprofundamento em back-end com C#</h3><p>Evolução da lógica de programação e da visão Full Stack para construir soluções cada vez mais completas.</p></div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section section--projects" id="projetos" aria-labelledby="projetos-title">
+            <div class="interface">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow">Trabalhos selecionados</p>
+                        <h2 id="projetos-title">Projetos que contam minha <strong>evolução.</strong></h2>
+                    </div>
+                    <p>Esta área cresce junto comigo. Cada projeto publicado aqui representa um problema resolvido e uma nova habilidade colocada em prática.</p>
+                </div>
+
+                <article class="project-featured reveal">
+                    <div class="project-preview" aria-hidden="true">
+                        <div class="browser-mockup">
+                            <div class="browser-mockup__bar"><span></span><span></span><span></span><small>brunnodev.portfolio</small></div>
+                            <div class="browser-mockup__content">
+                                <span class="preview-label">PORTFÓLIO</span>
+                                <strong>Ideias que ganham<br><em>forma digital.</em></strong>
+                                <i></i><i></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-info__type">Projeto em destaque · 2026</p>
+                        <h3>Portfólio pessoal</h3>
+                        <p>
+                            Experiência responsiva criada para apresentar minha trajetória, habilidades e projetos de
+                            forma direta. O projeto prioriza semântica, acessibilidade, performance e identidade visual.
+                        </p>
+                        <ul class="tags" aria-label="Tecnologias utilizadas">
+                            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsivo</li>
+                        </ul>
+                        <div class="project-actions">
+                            <a class="button button--small" href="projeto-portfolio.html">Ver estudo de caso <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                            <a class="text-link" href="https://github.com/BrunnoRBertunes" target="_blank" rel="noopener noreferrer">Acompanhar no GitHub <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="projects-next reveal">
+                    <div>
+                        <span class="projects-next__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+                        <div><h3>Próximos projetos em construção</h3><p>Novos estudos de caso serão adicionados com contexto, decisões técnicas e resultados.</p></div>
+                    </div>
+                    <a class="text-link" href="https://github.com/BrunnoRBertunes?tab=repositories" target="_blank" rel="noopener noreferrer">Ver repositórios <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contato" aria-labelledby="contato-title">
+            <div class="interface contact__content">
+                <div class="contact__copy reveal">
+                    <p class="eyebrow">Vamos criar algo juntos?</p>
+                    <h2 id="contato-title">Tenho espaço para <strong>novas ideias.</strong></h2>
+                    <p>Se você procura alguém comprometido, atento aos detalhes e pronto para evoluir, minha caixa de entrada está aberta.</p>
+                    <a class="contact__email" href="mailto:brunnorabelob@gmail.com">
+                        <span>brunnorabelob@gmail.com</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="form-field">
+                        <label for="contact-name">Seu nome</label>
+                        <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Como posso te chamar?">
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-email">Seu e-mail</label>
+                        <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="voce@empresa.com">
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-subject">Assunto</label>
+                        <input id="contact-subject" name="subject" type="text" required placeholder="Projeto, oportunidade ou conversa">
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-message">Mensagem</label>
+                        <textarea id="contact-message" name="message" rows="5" required placeholder="Conte um pouco sobre o que você tem em mente..."></textarea>
+                    </div>
+                    <button class="button" type="submit">Preparar e-mail <i class="bi bi-send" aria-hidden="true"></i></button>
+                    <p class="form-note">Nenhum dado é armazenado pelo site. Depois de preparar, você escolhe como enviar.</p>
+
+                    <div class="delivery-options" id="delivery-options" hidden aria-live="polite">
+                        <p class="delivery-options__status" id="delivery-status">Mensagem pronta. Escolha como deseja continuar:</p>
+                        <a class="button delivery-options__gmail" id="gmail-link" href="#" target="_blank" rel="noopener noreferrer">
+                            Abrir no Gmail <i class="bi bi-google" aria-hidden="true"></i>
+                        </a>
+                        <div class="delivery-options__alternatives">
+                            <a id="mailto-link" href="#"><i class="bi bi-envelope" aria-hidden="true"></i> Aplicativo de e-mail</a>
+                            <button id="copy-message" type="button"><i class="bi bi-copy" aria-hidden="true"></i> Copiar mensagem</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="interface footer__content">
+            <a class="brand" href="#inicio"><span class="brand__mark" aria-hidden="true">&lt;/&gt;</span><span>Brunno<span>Dev</span></span></a>
+            <p>Projetado e desenvolvido por Brunno Rabelo · <span id="current-year">2026</span></p>
+            <a class="back-to-top" href="#inicio" aria-label="Voltar ao início"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+</body>
+
+</html>
